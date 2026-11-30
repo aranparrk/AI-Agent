@@ -1,5 +1,6 @@
 package com.human.mini_prj.dto;
 
+import com.human.mini_prj.constant.IndexStatus;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
@@ -10,13 +11,15 @@ import java.time.LocalDateTime;
 @Setter
 @NoArgsConstructor
 public class BoardResDto {
-    private Long id;
+    private Long boardId;
     private String title;
     private String content;
     private String email;
     private String name;
-    private LocalDateTime regDate;
     private int viewCount;
     private long likeCount;
     private long commentCount;
+    private LocalDateTime regDate;
+    private IndexStatus indexStatus; // 색인 상태
+    private String indexError; // 색인 실패 사유
 }
